@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scrSettingsFunctions",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scrSettingsFunctions",
+  "parent":{
+    "name":"Settings",
+    "path":"folders/Scripts/General/Settings.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

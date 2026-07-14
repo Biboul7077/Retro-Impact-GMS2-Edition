@@ -1,0 +1,55 @@
+{
+  "player": {
+    "name": "Biboul",
+    "ar": 12,
+    "primogems": 600,
+    "mora": 15000
+  },
+  "characters_owned": [
+    {
+      "id": "amber",
+      "level": 20,
+      "xp": 1500,
+      "ascension": 1,
+      "friendship": 3,
+      "weapon": {
+        "id": "slingshot",
+        "level": 15,
+        "refinement": 2
+      },
+      "artifacts": {
+        "flower": "adventurer_flower",
+        "plume": "adventurer_plume",
+        "sands": null,
+        "goblet": null,
+        "circlet": null
+      }
+    },
+    {
+      "id": "kaeya",
+      "level": 18,
+      "xp": 1200,
+      "ascension": 0,
+      "friendship": 1,
+      "weapon": {
+        "id": "cool_steel",
+        "level": 10,
+        "refinement": 1
+      },
+      "artifacts": {
+        "flower": null,
+        "plume": null,
+        "sands": null,
+        "goblet": null,
+        "circlet": null
+      }
+    }
+  ],
+  "teams": [
+    {
+      "name": "Exploration",
+      "active_index": 0,
+      "members": ["amber", "kaeya", null, null]
+    }
+  ]
+}

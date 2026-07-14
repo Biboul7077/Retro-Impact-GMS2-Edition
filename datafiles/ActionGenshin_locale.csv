@@ -1,0 +1,98 @@
+,EN,FR,DE
+WANDERERS_TRAIL_Paimon_1,"So... what you're trying to say is that you fell here... from another world?","Ça veut dire que vous venez… d'un autre monde ?","Ihr seid einfach so hergekommen? Aus einer anderen Welt?"
+WANDERERS_TRAIL_Paimon_2,"But when you wanted to leave, and go on to the next world, your path was blocked by some unknown god?","Vous vouliez partir d'ici pour le prochain monde, mais une divinité inconnue vous en a empêché ?","Als ihr diese Welt verlassen und in die nächste Welt dehen wolltet hat euch eine fremde Gottheit aufgehalten?"
+WANDERERS_TRAIL_Traveler_1,"And just like that, the god took away my brother","Voilà comment cette divinité a emporté mon grand frère.","Und so entführte die fremde Gottheit meinen Bruder."
+WANDERERS_TRAIL_Traveler_2,"Some kind of seal was cast upon me, and I lost my power. So whilst we used to cross world after world, we are now trapped here","Mon pouvoir a aussi été scellé par le dieu. Nous pouvions voyager librement entre les mondes, mais maintenant nous sommes coincés ici...","AuBerdem wurden mir meine eigentlichen Kräfte geraubt. Einst konnten wir die Welten frei durchstreifen und nun sitze ich hier fest."
+WANDERERS_TRAIL_Traveler_3,"How many years ago was it? I don't know...","Combien de temps s'est écoulé ? Je l'ignore...","Ich weiB schon gar nicht mehr, von wie vielen Jahren das gewesen sein muss."
+WANDERERS_TRAIL_Traveler_4,"But I intend to find out.","Mais je compte bien tirer tout ça au clair.","Aber ich werde das nicht auf sich beruhen lassen."
+WANDERERS_TRAIL_Traveler_5,"After I awoke, I was all alone - right up until I met you two months ago.","À mon réveil, j'ai erré seule, jusqu'à ce que je te rencontre, il y a deux mois.","Nachdem ich erwacht war, bin ich ganz allein umhergewandert, bis ich dich vor zwei Monaten traf."
+WANDERERS_TRAIL_Paimon_3,"Yeah, Paimon really owes you for that. Otherwise Paimon likely would have drowned...","Oui, heureusement que tu m'as sauvée de la noyade ! Je ne serais pas là aujourd'hui sinon...","Und ich bin dir immer noch dankbarn, dass du mich vor dem Ertrinken derettet hast!"
+WANDERERS_TRAIL_Paimon_4,"So, Paimon will do her best to be a great guide!","Tu peux compter sur moi pour te guider !","Deswegen werde ich dir auf deinem Weg beistehen."
+WANDERERS_TRAIL_Paimon_5,"We should head off. Let's get going!","C'est l'heure d'y aller. En route !","Gut, wir müssen los."
+//Upon approaching the cliff
+WANDERERS_TRAIL_Paimon_6,"The path ends here — guess we'll just have to climb.","On dirait que le chemin s'arrête ici ? Faut qu'on escalade pour continuer. Enfin, moi je peux flotter...","Hier geht es nicht weiter ... Dann musst du wohl klettern."
+WANDERERS_TRAIL_Paimon_7,"Climbing depletes stamina, and depleted stamina takes time to recover!","L'escalade consomme de l'endurance. Il suffit d'attendre pour la recharger ~","Klettern verbraucht Ausdauer, die sich aber mit der Zeit von selbst wiederherstellt."
+//After climbing
+WANDERERS_TRAIL_Paimon_8,"Okay, let's take the route we planned!","OK ! Suivons le chemin comme prévu.","Dann gehen wir die Strecke, wie wir geplant haben."
+WANDERERS_TRAIL_Paimon_9,"We're off to... a Statue of The Seven!","Objectif : la Statue des Sept !","Auf zur Statue der Sieben!"
+WANDERERS_TRAIL_Paimon_10,"Which of The Seven are you looking for exactly?","Lequel des Sept Archons cherches-tu ?","Ich frage mich, welche der sieben Gottheiten in dieser Welt die ist, nach der du suchst."
+
+//Approach the ledge
+BIRD_EYE_VIEW_Paimon_1," Oh wowwwww!","Ouah !","Ooooh!"
+BIRD_EYE_VIEW_Paimon_2," That's a Statue of The Seven!","Ta-daaam ~ Voilà une Statue des Sept !","Das ist die Statue der Sieben"
+BIRD_EYE_VIEW_Paimon_3," There are a few of these statues scattered across the land to show The Seven's protection over the world.","Ces statues sont éparpillées un peu partout sur le continent ; elles représentent la protection des Sept Archons.","Überall im Land sind die Statuen der Gottheiten verteilt, um zu zeigen, dass sie über diese Welt wachen."
+BIRD_EYE_VIEW_Paimon_4," Among the seven gods, this god controls the wind.","Cet Archon que tu vois là contrôle le vent, alors on l'appelle l'Archon Anémo.","Diese Gottheiten beherrschen die verschiedenen Elemente. Diese hier kontrolliert den Wind."
+BIRD_EYE_VIEW_Paimon_5," Paimon's not sure whether the god you're looking for is the Anemo God, but...","Je ne sais pas si c'est lui que tu cherches, mais…","Ich bin zwar nicht sicher, ob der Gott des Windes der ist, den du suchst, aber ..."
+BIRD_EYE_VIEW_Paimon_6," Paimon'll take you to the Anemo God's place first, and there's a reason why~","Je veux t'amener jusqu'au domaine de l'Archon Anémo, et j'ai une bonne raison pour ça !","Natürlich bringe ich dich nicht ohne Grund in das Gebiet dieses Gottes."
+//If the player walks away from the quest area
+BIRD_EYE_VIEW_Paimon_7," Hey! Where are you going? Come to Paimon!","Hé ! C'est vers moi qu'il faut nager !",
+BIRD_EYE_VIEW_Paimon_8," Don't stray too far from Paimon!","Ne t'éloignes pas trop de moi !"
+//Follow Paimon to the Statue of the Seven
+BIRD_EYE_VIEW_Paimon_9," As we all know, poetry and language flow like the wind...","le vent porte les mots et les poèmes...","Denn wie wir wissen, werden Sprache und Poesie mit dem Wind weitergetragen ..."
+BIRD_EYE_VIEW_Paimon_10," There'll definitely be someone there who knows about your brother. At least, that's what Paimon thinks!","Il y aura sûrement quelqu'un qui saura quelque chose à propos de ta soeur/ton frère !","Da wird es sicher jemanden geben, der etwas über deinen Bruder weiB. Ganz bestimmt !"
+BIRD_EYE_VIEW_Paimon_11," Whether the gods actually answer you is a different story. You never know unless you try.","Par contre, je ne sais pas si les Archons répondront à notre appel : ça dépend d'eux... Mais ça ne coûte rien d'essayer !","Ob die Götter dir antworten, ist natürlich eine andere Frage. Das werden wir nur herausfinden, indem du es versuchst."
+BIRD_EYE_VIEW_Paimon_12," So, let's hop to it!","Allons-y ! Pas une minute à perdre !","Na, dann legen wir mal los !"
+BIRD_EYE_VIEW_Paimon_13," You can swim right over!","Tu peux nager jusqu'à moi !","Du kannst gleich zur anderen Seite schwimmen."
+
+//After communing with Anemo
+UNEXPECTED_POWER_Paimon_1,"Ooh! Did you just feel the elements of the world?","","Oha! Hast du eben die Elemente dieser Welt gespürt?"
+UNEXPECTED_POWER_Paimon_2,"Seems all you had to do was just touch the statue and you got the power of Anemo!","","Sieht aus, als müsstest du nur die Statue berühren, um die elementare Anemo-Kraft zu erhalten."
+UNEXPECTED_POWER_Paimon_3,"As much as they may want it, people in this world can never get a hold of powers as easily as you...","","Die Wesen in dieser Welt kommen nicht so einfach wie du an ihre Kräfte, musst du wissen"
+UNEXPECTED_POWER_Option1, "I think I know why, it's because...","","Diese Fähigkeit habe ich sicher, weil ..."
+UNEXPECTED_POWER_Paimon_4,"Ah-ha, it's because you're not from this world to begin with.","","weil du gar aus dieser Welt stammst."
+UNEXPECTED_POWER_Option2,"This can't be good...","","Das Ganze ist ziemlich seltsam."
+UNEXPECTED_POWER_Paimon_5,"It's a bit rude to say that about the power the gods just gave you!","",
+UNEXPECTED_POWER_Paimon_6,"If we keep heading west from here, we'll eventually reach Mondstadt, the City of Freedom.","","Wenn du von hier aus wieter nach Westen gehst, triffst du auf die Stadt der Freiheit, Mondstadt."
+UNEXPECTED_POWER_Paimon_7,"Mondstadt is the city of wind, because they worship the God of Anemo.","","In Mondstadt huldigt man dem Gott des Windes, es ist auch die Stadt des Windes"
+UNEXPECTED_POWER_Paimon_8,"So perhaps, because you got power from the God of Anemo, you can find some clues there.","","Vielleicht findest du ja dort Spuren? SchlieBlich hast du diese KRaft von dieser Statue hier bekommen."
+UNEXPECTED_POWER_Paimon_9,"There are also lots of bards there, so perhaps one of them has heard news of your brother.","","AuBerdem soll es in Mondstadt viele Barden geben. Vielleicht einer ja von deinem Bruder gehört"
+UNEXPECTED_POWER_Paimon_10,"Let's move then!","","Gehen wir's an!"
+UNEXPECTED_POWER_Paimon_11,"The elements in this world responded to your prayers and Paimon thinks that's a lovely sign.","","Die Elemente dieser Welt haben auf deine Gebete reagiert. Ich denker, das ist ein wahrhaft gutes Zeichen."
+//After defeating the slimes
+UNEXPECTED_POWER_Paimon_12,"These are the Anemo powers you got from the Statue of The Seven.","","Dies ist die Anemo-Kraft, die du eben von der Statue der Sieben erhalten hast."
+UNEXPECTED_POWER_Paimon_13,"Aww... Paimon's so jealous! Why doesn't Paimon get cool fighting powers!?","","Paimon ist ganz neidisch! Paimon will auch solche tollen Kampfkünste draufhaben."
+
+//
+
+//Overworld
+STATUE_SEVEN,"The world opens itself before those with noble hearts.",""
+
+QUEST_HatStart1,"Hello there, you look like a brave adventurer","Bonjour, tu as l'air d'un aventurier courageux","Hallo, du siehst aus wie ein mutiger Abenteurer","こんにちは、あなたは勇敢な冒険者のように見えます"
+QUEST_HatStart2,"With that cape and all...","Avec cette cape et tout...","Mit diesem Umhang und allem...","そのマントとすべてで…"
+QUEST_HatStart3,"Anyway, could you help me find my missing hat ?","Quoi qu'il en soit, pourrais-tu m'aider à retrouver mon chapeau perdu ?","Könntest du mir trotzdem helfen, meinen verlorenen Hut zu finden?","とにかく、私の失われた帽子を見つけるのを手伝ってくれませんか？"
+QUEST_HatStartFound1,"Wow, you found my hat without me even asking you to !","Wow, tu as trouvé mon chapeau sans même que je te le demande !","Wow, du hast meinen Hut gefunden, ohne dass ich dich überhaupt darum gebeten habe!","わあ、頼んでもいないのに私の帽子を見つけてくれた！"
+QUEST_HatStartFound2, "You are a true hero indeed","Tu es vraiment un vrai héros","Du bist wirklich ein wahrer Held","あなたは本当に真の英雄です"
+QUEST_HatStartWrong,"Bro, stop bringing me random stuff, please.","Frère, arrête de m'apporter des trucs au hasard, s'il te plaît.","Bruder, hör auf, mir zufällige Sachen zu bringen, bitte.","兄弟、ランダムなものを持ってくるのはやめてください。"
+QUEST_Accept,"Sure","Bien sûr","Sicher","もちろん"
+QUEST_Decline,"Maybe later","Peut-être plus tard","Vielleicht später","また今度"
+QUEST_HatAccepted,"Thanks","Merci","Danke","ありがとう"
+QUEST_HatDetails,"I think I left it in that big scary cave to the north east","Je pense que je l'ai laissé dans cette grande grotte effrayante au nord-est","Ich glaube, ich habe es in dieser großen, unheimlichen Höhle im Nordosten gelassen","たぶん、北東のあの大きな怖い洞窟に置き忘れたと思う"
+QUEST_HatDeclined,"Oh, okay... Maybe another time then","Oh, d'accord... Peut-être une autre fois alors","Oh, okay... Vielleicht ein anderes Mal dann","ああ、わかった…じゃあまた今度ね"
+QUEST_HatReminder,"You might need a specific item to get there","Tu pourrais avoir besoin d'un objet spécifique pour y arriver","Du brauchst vielleicht einen bestimmten Gegenstand, um dorthin zu gelangen","そこに行くには特定のアイテムが必要かもしれない"
+QUEST_HatWrongItem,"That's not my hat, bro. How am I supposed to wear this ??","Ce n'est pas mon chapeau, mec. Comment suis-je censé porter ça ??","Das ist nicht mein Hut, Bruder. Wie soll ich das tragen??","それは私の帽子じゃないよ、兄弟。どうやってこれをかぶるの？？"
+QUEST_HatFound,"Wow, you found my hat !","Wow, tu as trouvé mon chapeau !","Wow, du hast meinen Hut gefunden!","わあ、私の帽子を見つけてくれた！"
+QUEST_HatThanks,"Thanks again, pal ! Appreciate it !","Merci encore, mon pote ! J'apprécie !","Nochmals danke, Kumpel! Ich schätze es!","改めてありがとう、友よ！感謝します！"
+DESC_NoDesc,"No item description found","Pas de description d'objet trouvée","Keine Artikelbeschreibung gefunden","アイテムの説明が見つかりません"
+
+SHOP_NotEnough,"You don't have enough money","Tu n'as pas assez d'argent","Du hast nicht genug Geld","お金が足りません"
+SHOP_Accept,"Buy","Acheter","Kaufen","購入する"
+SHOP_Decline,"Cancel","Annuler","Abbrechen","キャンセル"
+SHOP_Bow,"Bow (cost: 15g)","Arc (coût : 15g)","Bogen (Kosten: 15g)","弓（コスト：25g）"
+SHOP_Bomb,"Bomb (cost: 10g/3)","Bombe (coût : 10g/3)","Bombe (Kosten: 10g/3)","爆弾（コスト：10g/3）"
+SHOP_Hook,"Hook (cost: 20g)","Crochet (coût : 20g)","Haken (Kosten: 20g)","フック（コスト：40g）"
+DESC_Bow,"A bow is a ranged weapon that fires arrows","Un arc est une arme à distance qui tire des flèches","Ein Bogen ist eine Fernkampfwaffe, die Pfeile abfeuert","弓は矢を放つ遠距離武器です"
+DESC_Bomb,"A bomb is an explosive device that deals area damage","Une bombe est un dispositif explosif qui inflige des dégâts de zone","Eine Bombe ist eine Sprengvorrichtung, die Flächenschaden verursacht","爆弾は範囲ダメージを与える爆発装置です"
+DESC_Hook,"A hook is a grappling tool that allows you to reach high places","Un crochet est un outil d'accroche qui vous permet d'atteindre des endroits élevés","Ein Haken ist ein Greifwerkzeug, mit dem du hohe Orte erreichen kannst","フックは高い場所に到達できるグラップリングツールです"
+
+//ITEM DESCRIPTION
+DESC_Apple,"Crisp and fragrant. Delicious raw or made into wine.",
+DESC_FowlSkewer,"A skewer of mushrooms and poultry. Fresh poultry is complimented by fragrant mushrooms. Don't be picky, chow down!",
+DESC_FishToast,"Onion-covered toast. A favorite amongst fishermen, they will stuff a bag with it and sit by the river all day.",
+DESC_RadishBalls,"Fried Radish Balls. Fragrant and crispy. Make sure to eat them while they're hot! Said to be a recipe from Liyue.",
+DESC_GrilledFish,"Fish grilled thoroughly with moderate fire, making it completely dry and crispy. The sprinkled pepper on top brings out the freshness of the fish."
+DESC_RadishVeggieSoup,"Radish-based vegetable soup. Its flavor is delicately between tart and sweet. With luscious radish, it's a well-balanced dish.","Une soupe avec du radis en ingrédient principal. Des morceaux de radis tendres se trouvent au fond de ce plat harmonieux et nourrissant."
+DESC_SatisfyingSalad,"A vegetable salad. Not just steamed potatoes and fresh vegetables, but also a hard-boiled egg to top it off. Satisfying to both the eyes and stomach."
+DESC_Steak,"A grilled steak. High heat has locked the juices in, giving one high expectations for when the meat is cut open."
+DESC_SweetMadame,"Honey-roasted fowl. The honey and sweet flowers come together to compliment the tender fowl meat."
+DESC_FriedEgg,"An egg fried on one side. The yolk flows out nicely when broken. So satisfying."
+DESC_CreamStew,"A meat and vegetable stew. The thick juices taste great with the tender meat and vegetables."

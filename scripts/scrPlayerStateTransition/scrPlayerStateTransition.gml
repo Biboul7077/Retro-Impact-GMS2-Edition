@@ -1,0 +1,6 @@
+function PlayerStateTransition()
+{
+	PlayerCollisionSolid();
+	
+	PlayerAnimateSprite();
+}

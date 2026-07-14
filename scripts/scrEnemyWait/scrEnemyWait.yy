@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scrEnemyWait",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scrEnemyWait",
+  "parent":{
+    "name":"General",
+    "path":"folders/Scripts/Entity/Enemies/General.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

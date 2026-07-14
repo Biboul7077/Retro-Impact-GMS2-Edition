@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"sndWalks_3",
+  "audioGroupId":{
+    "name":"SFX",
+    "path":"audiogroups/SFX",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.15335602,
+  "exportDir":"",
+  "name":"sndWalks_3",
+  "parent":{
+    "name":"Sound Effect",
+    "path":"folders/Sounds/Sound Effect.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sndWalks_3.mp3",
+  "volume":1.0,
+}

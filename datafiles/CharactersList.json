@@ -1,0 +1,106 @@
+{
+  "characters": [
+    {
+      "id": "lumine",
+      "name": "Lumine",
+      "element": "anemo",
+      "weapon_type": "sword",
+      "rarity": 5,
+      "stats": {
+        "hp": 1000,
+        "atk": 18,
+        "def": 50,
+        "energy_recharge": 1.0
+      },
+      "abilities": {
+        "normal_attack": {
+          "name": "Foreign Ironwind",
+          "damage": [8, 10, 13]
+        },
+        "skill": {
+          "name": "Palm Vortex",
+          "cooldown": 7,
+          "damage": 120
+        },
+        "burst": {
+          "name": "Gust Surge",
+          "energy_cost": 60,
+          "damage": 200
+        }
+      },
+      "sprite": {
+        "idle": "sprites/lumine_idle.png",
+        "run": "sprites/lumine_run.png",
+        "dodge": "sprites/lumine_dodge.png"
+      }
+    },
+    {
+      "id": "klee",
+      "name": "Klee",
+      "element": "pyro",
+      "weapon_type": "catalyst",
+      "rarity": 5,
+      "stats": {
+        "hp": 800,
+        "atk": 20,
+        "def": 40,
+        "energy_recharge": 1.2
+      },
+        "abilities": {
+            "normal_attack": {
+            "name": "Kaboom!",
+            "damage": [12, 15, 18]
+            },
+            "skill": {
+            "name": "Jumpy Dumpty",
+            "cooldown": 10,
+            "damage": 150
+            },
+            "burst": {
+            "name": "Sparks 'n' Splash",
+            "energy_cost": 70,
+            "damage": 250
+            }
+      },
+        "sprite": {
+            "idle": "sprites/klee_idle.png",
+            "run": "sprites/klee_run.png",
+            "dodge": "sprites/klee_dodge.png"
+        }
+    },
+    {
+      "id": "biboul",
+      "name": "Biboul",
+      "element": "cryo",
+      "weapon_type": "catalyst",
+      "rarity": 4,
+      "stats": {
+        "hp": 900,
+        "atk": 22,
+        "def": 45,
+        "energy_recharge": 1.1
+      },
+        "abilities": {
+            "normal_attack": {
+            "name": "Frostbite",
+            "damage": [10, 12, 14]
+            },
+            "skill": {
+            "name": "Ice Shard",
+            "cooldown": 8,
+            "damage": 130
+            },
+            "burst": {
+            "name": "Killer Whale",
+            "energy_cost": 60,
+            "damage": 220
+            }
+      },
+        "sprite": {
+            "idle": "sprites/biboul_idle.png",
+            "run": "sprites/biboul_run.png",
+            "dodge": "sprites/biboul_dodge.png"
+        }
+    }
+  ]
+}

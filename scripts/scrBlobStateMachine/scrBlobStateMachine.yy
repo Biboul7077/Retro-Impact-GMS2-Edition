@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scrBlobStateMachine",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scrBlobStateMachine",
+  "parent":{
+    "name":"Blob",
+    "path":"folders/Scripts/Entity/Enemies/Blob.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

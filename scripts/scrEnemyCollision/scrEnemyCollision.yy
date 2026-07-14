@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scrEnemyCollision",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scrEnemyCollision",
+  "parent":{
+    "name":"General",
+    "path":"folders/Scripts/Entity/Enemies/General.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

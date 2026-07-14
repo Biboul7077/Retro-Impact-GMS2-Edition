@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GameData_Inventory",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GameData_Inventory",
+  "parent":{
+    "name":"DATA",
+    "path":"folders/Scripts/DATA.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

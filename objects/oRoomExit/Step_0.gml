@@ -1,0 +1,16 @@
+/// @desc Cause a room transition
+
+if instance_exists(oPlayer) && position_meeting(oPlayer.x, oPlayer.y, id)
+{
+	if !instance_exists(oTransition)
+	{
+		global.targetRoom = targetRoom;
+		global.targetX = targetX;
+		global.targetY = targetY;
+		global.targetDir = oPlayer.direction;
+		with oPlayer state = PlayerStateTransition;
+	
+		RoomTransition(type, targetRoom);
+		instance_destroy();
+	}
+}

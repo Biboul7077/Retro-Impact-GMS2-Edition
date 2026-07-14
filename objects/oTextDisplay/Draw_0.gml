@@ -1,0 +1,2 @@
+draw_text_ext_transformed_color(x + 9, y - 9, value, 5, -1, size, size, 0, c_black, c_black, c_black, c_black, 1)
+draw_text_ext_transformed_color(x + 8, y - 8, value, 5, -1, size, size, 0, color, color, color, color, 1)

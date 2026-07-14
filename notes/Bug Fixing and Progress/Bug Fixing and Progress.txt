@@ -1,0 +1,17 @@
+1. Ajouter dans les paramètres de contrôles :
+ - l'attaque (clic droit)
+ - les interactions (F key)
+ - l'esquive (Shift)
+2. Ajouter le suivi de quête
+3. Ajouter nourriture (pour heal) (en cours) (individualiser les cibles de cuisines)
+4. Acte 1 Complet (2/9)
+5. Refasse asset décoratifs et le level design
+6. Réaction élémentaire
+7. Personnage de Lys
+
+-More than 3 enemies
+-Status Effects like Poison 
+
+BUG :
+if you leave the game window before entering your save, the game will crash (because some variable hasnt been set yet)
+collisions
